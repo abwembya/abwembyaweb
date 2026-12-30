@@ -4,10 +4,11 @@ sidebar:
   education: true
 
   name: Anthony Bwembya
-  tagline: "Experimental Physicist | Detector Systems | Signal Processing | Scientific Computing"
+  tagline: "Experimental Physicist | Sensor Systems | Scientific Computing | Applied AI | Nuclear Technology"
   avatar:
 
   email: contact@abwembya.com
+  phone: "+260 978 112 646"
   website: https://abwembya.com/
   linkedin: anthony-bwembya
   github: abwembya
@@ -42,6 +43,8 @@ sidebar:
       - item: Scientific machine learning
       - item: Sustainable technology
       - item: Detector development
+      - item: Nuclear technology
+      - item: Energy analytics
 
 career-profile:
   title: Professional Profile
@@ -50,7 +53,7 @@ career-profile:
 
     My doctoral research within the international Pierre Auger Collaboration advanced radio-interferometric reconstruction of very inclined cosmic-ray air showers through timing validation, antenna-response studies, simulation, statistics, and array-wide quality control. The same core methods extend naturally to radar, remote sensing, Earth observation, and other distributed sensing systems.
 
-    I am open to research and industry collaborations where sensing, scientific computing, AI, and rigorous quantitative reasoning meet.
+    My MSc in Nuclear Physics and Technology included nuclear thermal engineering and practical nuclear power plant experience. I also apply geospatial analysis and scientific machine learning to environmental and infrastructure challenges. Based in Zambia, I am available immediately for industry, consultancy and research opportunities and open to international relocation.
 
 education:
   title: Education
@@ -62,12 +65,12 @@ education:
         Thesis: *In Phase With the Cosmos: Mass Composition of Cosmic Rays via Radio Interferometry*. PhD awarded on **6 October 2026**. [Read the thesis in the Radboud Repository](https://hdl.handle.net/2066/334492). Research conducted within the Pierre Auger Collaboration and the Nikhef research programme.
 
         Defence records: [Radboud University](https://www.ru.nl/en/about-us/events/in-phase-with-the-cosmos) · [Nikhef](https://www.nikhef.nl/en/news-and-events/events/phd-defense-anthony-bwembya-ru/).
-    - degree: MSc, Nuclear Physics and Technology
+    - degree: MSc, Nuclear Physics and Technology (honours)
       university: National Research Nuclear University MEPhI, Russia
       time: 2018 – 2021
       details: |
-        Modelled the high-energy cosmic-ray positron excess using PAMELA and AMS-02 observations and the GALPROP propagation framework. Served as a Nuclear Ambassador for Rosatom during this period.
-    - degree: BSc, Physics
+        Modelled the high-energy cosmic-ray positron excess using PAMELA and AMS-02 observations and the GALPROP propagation framework. Completed nuclear thermal engineering training and practical nuclear power plant experience during the MSc. Served as a Nuclear Ambassador for Rosatom during this period.
+    - degree: BSc, Physics (honours)
       university: University of Zambia
       time: 2013 – 2017
       details: |
@@ -81,11 +84,13 @@ experiences:
       company: Radboud University · Pierre Auger Collaboration
       details: |
         - Developed calibration and reconstruction workflows for a distributed 30–80 MHz radio-detector array.
-        - Built phase-based timing methods and independent closure tests supporting sub-nanosecond validation of station-to-station timing.
+        - Achieved 0.83 ns timing precision for a representative station pair using four beacon frequencies, with independent broadcast signal validation.
+        - Developed closure optimisation that reduced failing triangle tests from 334 to zero and mean discrepancy from 25.43 ns to 0.18 ns in a representative event.
+        - Organised, led and personally carried out the November 2023 and August 2024 differential GPS surveys covering 64 distinct detector stations.
         - Achieved the first successful interferometric reconstruction of a very inclined air-shower event during the project.
         - Studied antenna response, detector position, atmospheric refractivity, and noise systematics.
         - Produced reproducible Python/C++ pipelines, diagnostic visualisations, and quality-control procedures for large scientific datasets.
-        - Contributed to detector operations, collaboration reviews, workshops, and technical documentation.
+        - Operated fluorescence detector and LiDAR systems; supported PMT and camera calibration, DAQ troubleshooting, monitoring, collaboration reviews and technical documentation.
     - role: Radiation Protection Officer
       time: 2021 – 2022
       company: Radiation Protection Authority of Zambia
@@ -126,6 +131,9 @@ projects:
       image_credit: Swansea University
       image_credit_link: https://www.swansea.ac.uk/arts-and-humanities/arts-and-humanities-research/past-research-projects/at-the-end-of-the-feeder-road/
       category: impact
+    - title: GridSense Zambia
+      tagline: "Technical collaboration proposal for solar generation and demand forecasting, battery storage performance, predictive maintenance and operational data quality. Proposal stage, not deployed."
+      category: impact
     - title: AI-Assisted RFI Classification
       tagline: Concept development for probabilistic interference classification and RFI-aware calibration in MeerKAT/SKA-relevant radio data.
       category: ai
@@ -151,6 +159,9 @@ skills:
     - title: Modelling, Statistics & Quality
       icon: chart-line
       items: [Uncertainty propagation, Statistical inference, CORSIKA / CoREAS, GALPROP, Model-to-data comparison, Simulation-based validation, Automated quality control, Sensor diagnostics, Reproducible workflows]
+    - title: Nuclear Technology & Radiation
+      icon: atom
+      items: [Nuclear thermal engineering, Nuclear instrumentation, Radiation protection, Alpha and gamma spectroscopy, X ray fluorescence, Radiation measurement]
     - title: Collaboration & Delivery
       icon: users
       items: [Technical documentation, Scientific communication, Stakeholder engagement, International collaboration, Teaching and mentoring, Safety procedures, Field operations, Cross-functional problem solving]

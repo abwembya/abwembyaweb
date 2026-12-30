@@ -25,8 +25,9 @@ sidebar_compact: true
 <section class="section">
   <h2 class="section-title"><span class="section-icon" aria-hidden="true"><i class="fas fa-chart-line"></i></span>Results at a Glance</h2>
   <div class="results-grid">
-    <article class="result-card"><strong>≈0.83 ns</strong><span>Independent timing validation using a broadcast carrier under suitable signal conditions.</span></article>
+    <article class="result-card"><strong>≈0.83 ns</strong><span>Timing precision for a representative station pair using four beacon frequencies, with independent broadcast signal validation.</span></article>
     <article class="result-card"><strong>≈800 events</strong><span>Timing-calibration study sample used to cross-check two independent phase-based methods.</span></article>
+    <article class="result-card"><strong>64 stations</strong><span>Organised, led and personally carried out differential GPS campaigns in November 2023 and August 2024.</span></article>
     <article class="result-card"><strong>First reconstruction</strong><span>Successful radio-interferometric reconstruction of a very inclined AugerPrime event during the project.</span></article>
   </div>
 </section>

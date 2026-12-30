@@ -13,7 +13,7 @@ permalink: /experience/
   <div class="card-grid">
     <article class="content-card"><h3>International collaboration</h3><p>Research within the Pierre Auger Collaboration, contributing to technical reviews, workshops, detector operations, and shared analysis workflows.</p></article>
     <article class="content-card"><h3>Teaching and mentoring</h3><p>Supported student learning in machine learning for particle physics and astrophysics, and supervised students during a field visit to the Boulby Underground Laboratory.</p></article>
-    <article class="content-card"><h3>Field operations</h3><p>Experience with radio detector stations, fluorescence telescopes, LiDAR systems, calibration campaigns, technical shifts, and safety-focused procedures.</p></article>
+    <article class="content-card"><h3>Field operations</h3><p>Organised, led and personally carried out differential GPS surveys of 64 distinct detector stations. Experienced in radio and fluorescence detector operations, LiDAR, calibration, DAQ troubleshooting and safety procedures.</p></article>
     <article class="content-card"><h3>Technical communication</h3><p>Prepared research presentations, analysis notes, diagnostic dashboards, documentation, and explanations for specialist and non-specialist audiences.</p></article>
   </div>
 </section>
